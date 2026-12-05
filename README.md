@@ -6,6 +6,7 @@ tensor's name and shape, so no weights are downloaded and the model is not run.
 
 Code for the blog series on [saliltrehan.com](https://www.saliltrehan.com).
 Part 1: [benchmarks](https://www.saliltrehan.com/post/qwen4-35b-a3b-benchmarks).
+Part 2: [architecture](https://www.saliltrehan.com/post/qwen4-35b-a3b-architecture), which uses the count below.
 
 ## Run
 
