@@ -1,0 +1,2482 @@
+{
+ "repo": "Qwen/Qwen4-35B-A3B",
+ "revision": "849378c8db0d4537b7c6731738147378729d8920",
+ "shards": 33,
+ "tensors": 1466,
+ "total_params": 56823261843,
+ "env": {
+  "python": "3.12.3",
+  "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.39",
+  "utc": "2026-12-05T04:52:52Z"
+ },
+ "patterns": {
+  "lm_head.weight": {
+   "tensors": 1,
+   "params": 508559360,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    248320,
+    2048
+   ]
+  },
+  "model.language_model.embed_tokens.weight": {
+   "tensors": 1,
+   "params": 508559360,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    248320,
+    2048
+   ]
+  },
+  "model.language_model.hyper_connection_mixer.hc_norm.weight": {
+   "tensors": 1,
+   "params": 8192,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    8192
+   ]
+  },
+  "model.language_model.hyper_connection_mixer.input_mix_weight_down.weight": {
+   "tensors": 1,
+   "params": 2097152,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    256,
+    8192
+   ]
+  },
+  "model.language_model.hyper_connection_mixer.input_mix_weight_up.weight": {
+   "tensors": 1,
+   "params": 2097152,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    8192,
+    256
+   ]
+  },
+  "model.language_model.layers.N.attn_hyper_connection.block_inject_weight.weight": {
+   "tensors": 40,
+   "params": 1310720,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    4,
+    8192
+   ]
+  },
+  "model.language_model.layers.N.attn_hyper_connection.hc_norm.weight": {
+   "tensors": 40,
+   "params": 327680,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    8192
+   ]
+  },
+  "model.language_model.layers.N.attn_hyper_connection.input_mix_weight_down.weight": {
+   "tensors": 40,
+   "params": 83886080,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    256,
+    8192
+   ]
+  },
+  "model.language_model.layers.N.attn_hyper_connection.input_mix_weight_up.weight": {
+   "tensors": 40,
+   "params": 83886080,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    8192,
+    256
+   ]
+  },
+  "model.language_model.layers.N.linear_attn.A_log": {
+   "tensors": 30,
+   "params": 960,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    32
+   ]
+  },
+  "model.language_model.layers.N.linear_attn.conv1d.weight": {
+   "tensors": 30,
+   "params": 983040,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    8192,
+    1,
+    4
+   ]
+  },
+  "model.language_model.layers.N.linear_attn.dt_bias": {
+   "tensors": 30,
+   "params": 960,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    32
+   ]
+  },
+  "model.language_model.layers.N.linear_attn.in_proj_a.weight": {
+   "tensors": 30,
+   "params": 1966080,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    32,
+    2048
+   ]
+  },
+  "model.language_model.layers.N.linear_attn.in_proj_b.weight": {
+   "tensors": 30,
+   "params": 1966080,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    32,
+    2048
+   ]
+  },
+  "model.language_model.layers.N.linear_attn.in_proj_qkv.weight": {
+   "tensors": 30,
+   "params": 503316480,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    8192,
+    2048
+   ]
+  },
+  "model.language_model.layers.N.linear_attn.in_proj_z.weight": {
+   "tensors": 30,
+   "params": 251658240,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    4096,
+    2048
+   ]
+  },
+  "model.language_model.layers.N.linear_attn.norm.weight": {
+   "tensors": 30,
+   "params": 3840,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    128
+   ]
+  },
+  "model.language_model.layers.N.linear_attn.out_proj.weight": {
+   "tensors": 30,
+   "params": 251658240,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    2048,
+    4096
+   ]
+  },
+  "model.language_model.layers.N.mlp.experts.down_proj": {
+   "tensors": 40,
+   "params": 10737418240,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    256,
+    2048,
+    512
+   ]
+  },
+  "model.language_model.layers.N.mlp.experts.gate_up_proj": {
+   "tensors": 40,
+   "params": 21474836480,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    256,
+    1024,
+    2048
+   ]
+  },
+  "model.language_model.layers.N.mlp.gate.weight": {
+   "tensors": 40,
+   "params": 20971520,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    256,
+    2048
+   ]
+  },
+  "model.language_model.layers.N.mlp.shared_expert.down_proj.weight": {
+   "tensors": 40,
+   "params": 41943040,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    2048,
+    512
+   ]
+  },
+  "model.language_model.layers.N.mlp.shared_expert.gate_proj.weight": {
+   "tensors": 40,
+   "params": 41943040,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    512,
+    2048
+   ]
+  },
+  "model.language_model.layers.N.mlp.shared_expert.up_proj.weight": {
+   "tensors": 40,
+   "params": 41943040,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    512,
+    2048
+   ]
+  },
+  "model.language_model.layers.N.mlp.shared_expert_gate.weight": {
+   "tensors": 40,
+   "params": 81920,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1,
+    2048
+   ]
+  },
+  "model.language_model.layers.N.mlp_hyper_connection.block_inject_weight.weight": {
+   "tensors": 40,
+   "params": 1310720,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    4,
+    8192
+   ]
+  },
+  "model.language_model.layers.N.mlp_hyper_connection.hc_norm.weight": {
+   "tensors": 40,
+   "params": 327680,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    8192
+   ]
+  },
+  "model.language_model.layers.N.mlp_hyper_connection.input_mix_weight_down.weight": {
+   "tensors": 40,
+   "params": 83886080,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    256,
+    8192
+   ]
+  },
+  "model.language_model.layers.N.mlp_hyper_connection.input_mix_weight_up.weight": {
+   "tensors": 40,
+   "params": 83886080,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    8192,
+    256
+   ]
+  },
+  "model.language_model.layers.N.ple.conv1d.weight": {
+   "tensors": 1,
+   "params": 32768,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    8192,
+    1,
+    4
+   ]
+  },
+  "model.language_model.layers.N.ple.key_proj.weight": {
+   "tensors": 1,
+   "params": 16777216,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    8192,
+    2048
+   ]
+  },
+  "model.language_model.layers.N.ple.norm_conv.weight": {
+   "tensors": 1,
+   "params": 8192,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    8192
+   ]
+  },
+  "model.language_model.layers.N.ple.norm_key.weight": {
+   "tensors": 1,
+   "params": 8192,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    8192
+   ]
+  },
+  "model.language_model.layers.N.ple.norm_query.weight": {
+   "tensors": 1,
+   "params": 8192,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    8192
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.layer_multipliers": {
+   "tensors": 1,
+   "params": 3,
+   "dtypes": [
+    "I64"
+   ],
+   "shape": [
+    3
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_0.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_1.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_10.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_100.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_101.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_102.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_103.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_104.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_105.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_106.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_107.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_108.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_109.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_11.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_110.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_111.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_112.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_113.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_114.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_115.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_116.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_117.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_118.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_119.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_12.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_120.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_121.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_122.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_123.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_124.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_125.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_126.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_127.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_13.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_14.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_15.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_16.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_17.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_18.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_19.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_2.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_20.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_21.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_22.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_23.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_24.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_25.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_26.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_27.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_28.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_29.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_3.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_30.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_31.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_32.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_33.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_34.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_35.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_36.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_37.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_38.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_39.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_4.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_40.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_41.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_42.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_43.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_44.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_45.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_46.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_47.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_48.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_49.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_5.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_50.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_51.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_52.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_53.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_54.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_55.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_56.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_57.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_58.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_59.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_6.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_60.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_61.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_62.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_63.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_64.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_65.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_66.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_67.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_68.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_69.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_7.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_70.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_71.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_72.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_73.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_74.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_75.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_76.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_77.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_78.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_79.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_8.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_80.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_81.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_82.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_83.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_84.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_85.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_86.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_87.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_88.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_89.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_9.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_90.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_91.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_92.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_93.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_94.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_95.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_96.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_97.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_98.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_embedding.shard_99.weight": {
+   "tensors": 1,
+   "params": 160003584,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1250028,
+    128
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_heads_offsets": {
+   "tensors": 1,
+   "params": 16,
+   "dtypes": [
+    "I64"
+   ],
+   "shape": [
+    16
+   ]
+  },
+  "model.language_model.layers.N.ple.ple_embedding.ngram_heads_vocab_sizes": {
+   "tensors": 1,
+   "params": 16,
+   "dtypes": [
+    "I64"
+   ],
+   "shape": [
+    16
+   ]
+  },
+  "model.language_model.layers.N.ple.value_proj.weight": {
+   "tensors": 1,
+   "params": 4194304,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    2048,
+    2048
+   ]
+  },
+  "model.language_model.layers.N.self_attn.indexer.index_qk_proj.weight": {
+   "tensors": 10,
+   "params": 13107200,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    640,
+    2048
+   ]
+  },
+  "model.language_model.layers.N.self_attn.indexer.k_layernorm.weight": {
+   "tensors": 10,
+   "params": 1280,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    128
+   ]
+  },
+  "model.language_model.layers.N.self_attn.indexer.q_layernorm.weight": {
+   "tensors": 10,
+   "params": 1280,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    128
+   ]
+  },
+  "model.language_model.layers.N.self_attn.k_norm.weight": {
+   "tensors": 10,
+   "params": 2560,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    256
+   ]
+  },
+  "model.language_model.layers.N.self_attn.k_proj.weight": {
+   "tensors": 10,
+   "params": 10485760,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    512,
+    2048
+   ]
+  },
+  "model.language_model.layers.N.self_attn.o_proj.weight": {
+   "tensors": 10,
+   "params": 83886080,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    2048,
+    4096
+   ]
+  },
+  "model.language_model.layers.N.self_attn.q_norm.weight": {
+   "tensors": 10,
+   "params": 2560,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    256
+   ]
+  },
+  "model.language_model.layers.N.self_attn.q_proj.weight": {
+   "tensors": 10,
+   "params": 167772160,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    8192,
+    2048
+   ]
+  },
+  "model.language_model.layers.N.self_attn.v_proj.weight": {
+   "tensors": 10,
+   "params": 10485760,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    512,
+    2048
+   ]
+  },
+  "model.visual.blocks.N.attn.proj.bias": {
+   "tensors": 27,
+   "params": 31104,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1152
+   ]
+  },
+  "model.visual.blocks.N.attn.proj.weight": {
+   "tensors": 27,
+   "params": 35831808,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1152,
+    1152
+   ]
+  },
+  "model.visual.blocks.N.attn.qkv.bias": {
+   "tensors": 27,
+   "params": 93312,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    3456
+   ]
+  },
+  "model.visual.blocks.N.attn.qkv.weight": {
+   "tensors": 27,
+   "params": 107495424,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    3456,
+    1152
+   ]
+  },
+  "model.visual.blocks.N.mlp.linear_fc1.bias": {
+   "tensors": 27,
+   "params": 116208,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    4304
+   ]
+  },
+  "model.visual.blocks.N.mlp.linear_fc1.weight": {
+   "tensors": 27,
+   "params": 133871616,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    4304,
+    1152
+   ]
+  },
+  "model.visual.blocks.N.mlp.linear_fc2.bias": {
+   "tensors": 27,
+   "params": 31104,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1152
+   ]
+  },
+  "model.visual.blocks.N.mlp.linear_fc2.weight": {
+   "tensors": 27,
+   "params": 133871616,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1152,
+    4304
+   ]
+  },
+  "model.visual.blocks.N.norm1.bias": {
+   "tensors": 27,
+   "params": 31104,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1152
+   ]
+  },
+  "model.visual.blocks.N.norm1.weight": {
+   "tensors": 27,
+   "params": 31104,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1152
+   ]
+  },
+  "model.visual.blocks.N.norm2.bias": {
+   "tensors": 27,
+   "params": 31104,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1152
+   ]
+  },
+  "model.visual.blocks.N.norm2.weight": {
+   "tensors": 27,
+   "params": 31104,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1152
+   ]
+  },
+  "model.visual.merger.linear_fc1.bias": {
+   "tensors": 1,
+   "params": 4608,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    4608
+   ]
+  },
+  "model.visual.merger.linear_fc1.weight": {
+   "tensors": 1,
+   "params": 21233664,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    4608,
+    4608
+   ]
+  },
+  "model.visual.merger.linear_fc2.bias": {
+   "tensors": 1,
+   "params": 2048,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    2048
+   ]
+  },
+  "model.visual.merger.linear_fc2.weight": {
+   "tensors": 1,
+   "params": 9437184,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    2048,
+    4608
+   ]
+  },
+  "model.visual.merger.norm.bias": {
+   "tensors": 1,
+   "params": 1152,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1152
+   ]
+  },
+  "model.visual.merger.norm.weight": {
+   "tensors": 1,
+   "params": 1152,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1152
+   ]
+  },
+  "model.visual.patch_embed.proj.bias": {
+   "tensors": 1,
+   "params": 1152,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1152
+   ]
+  },
+  "model.visual.patch_embed.proj.weight": {
+   "tensors": 1,
+   "params": 1769472,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1152,
+    3,
+    2,
+    16,
+    16
+   ]
+  },
+  "model.visual.pos_embed.weight": {
+   "tensors": 1,
+   "params": 2654208,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    2304,
+    1152
+   ]
+  },
+  "mtp.fc_embedding.weight": {
+   "tensors": 1,
+   "params": 4194304,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    2048,
+    2048
+   ]
+  },
+  "mtp.fc_hidden.weight": {
+   "tensors": 1,
+   "params": 4194304,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    2048,
+    2048
+   ]
+  },
+  "mtp.hyper_connection_mixer.hc_norm.weight": {
+   "tensors": 1,
+   "params": 8192,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    8192
+   ]
+  },
+  "mtp.hyper_connection_mixer.input_mix_weight_down.weight": {
+   "tensors": 1,
+   "params": 2097152,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    256,
+    8192
+   ]
+  },
+  "mtp.hyper_connection_mixer.input_mix_weight_up.weight": {
+   "tensors": 1,
+   "params": 2097152,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    8192,
+    256
+   ]
+  },
+  "mtp.layers.N.attn_hyper_connection.block_inject_weight.weight": {
+   "tensors": 1,
+   "params": 32768,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    4,
+    8192
+   ]
+  },
+  "mtp.layers.N.attn_hyper_connection.hc_norm.weight": {
+   "tensors": 1,
+   "params": 8192,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    8192
+   ]
+  },
+  "mtp.layers.N.attn_hyper_connection.input_mix_weight_down.weight": {
+   "tensors": 1,
+   "params": 2097152,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    256,
+    8192
+   ]
+  },
+  "mtp.layers.N.attn_hyper_connection.input_mix_weight_up.weight": {
+   "tensors": 1,
+   "params": 2097152,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    8192,
+    256
+   ]
+  },
+  "mtp.layers.N.mlp.experts.down_proj": {
+   "tensors": 1,
+   "params": 268435456,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    256,
+    2048,
+    512
+   ]
+  },
+  "mtp.layers.N.mlp.experts.gate_up_proj": {
+   "tensors": 1,
+   "params": 536870912,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    256,
+    1024,
+    2048
+   ]
+  },
+  "mtp.layers.N.mlp.gate.weight": {
+   "tensors": 1,
+   "params": 524288,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    256,
+    2048
+   ]
+  },
+  "mtp.layers.N.mlp.shared_expert.down_proj.weight": {
+   "tensors": 1,
+   "params": 1048576,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    2048,
+    512
+   ]
+  },
+  "mtp.layers.N.mlp.shared_expert.gate_proj.weight": {
+   "tensors": 1,
+   "params": 1048576,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    512,
+    2048
+   ]
+  },
+  "mtp.layers.N.mlp.shared_expert.up_proj.weight": {
+   "tensors": 1,
+   "params": 1048576,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    512,
+    2048
+   ]
+  },
+  "mtp.layers.N.mlp.shared_expert_gate.weight": {
+   "tensors": 1,
+   "params": 2048,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    1,
+    2048
+   ]
+  },
+  "mtp.layers.N.mlp_hyper_connection.block_inject_weight.weight": {
+   "tensors": 1,
+   "params": 32768,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    4,
+    8192
+   ]
+  },
+  "mtp.layers.N.mlp_hyper_connection.hc_norm.weight": {
+   "tensors": 1,
+   "params": 8192,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    8192
+   ]
+  },
+  "mtp.layers.N.mlp_hyper_connection.input_mix_weight_down.weight": {
+   "tensors": 1,
+   "params": 2097152,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    256,
+    8192
+   ]
+  },
+  "mtp.layers.N.mlp_hyper_connection.input_mix_weight_up.weight": {
+   "tensors": 1,
+   "params": 2097152,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    8192,
+    256
+   ]
+  },
+  "mtp.layers.N.self_attn.indexer.index_qk_proj.weight": {
+   "tensors": 1,
+   "params": 1310720,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    640,
+    2048
+   ]
+  },
+  "mtp.layers.N.self_attn.indexer.k_layernorm.weight": {
+   "tensors": 1,
+   "params": 128,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    128
+   ]
+  },
+  "mtp.layers.N.self_attn.indexer.q_layernorm.weight": {
+   "tensors": 1,
+   "params": 128,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    128
+   ]
+  },
+  "mtp.layers.N.self_attn.k_norm.weight": {
+   "tensors": 1,
+   "params": 256,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    256
+   ]
+  },
+  "mtp.layers.N.self_attn.k_proj.weight": {
+   "tensors": 1,
+   "params": 1048576,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    512,
+    2048
+   ]
+  },
+  "mtp.layers.N.self_attn.o_proj.weight": {
+   "tensors": 1,
+   "params": 8388608,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    2048,
+    4096
+   ]
+  },
+  "mtp.layers.N.self_attn.q_norm.weight": {
+   "tensors": 1,
+   "params": 256,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    256
+   ]
+  },
+  "mtp.layers.N.self_attn.q_proj.weight": {
+   "tensors": 1,
+   "params": 16777216,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    8192,
+    2048
+   ]
+  },
+  "mtp.layers.N.self_attn.v_proj.weight": {
+   "tensors": 1,
+   "params": 1048576,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    512,
+    2048
+   ]
+  },
+  "mtp.pre_fc_norm_embedding.weight": {
+   "tensors": 1,
+   "params": 2048,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    2048
+   ]
+  },
+  "mtp.pre_fc_norm_hidden.weight": {
+   "tensors": 1,
+   "params": 8192,
+   "dtypes": [
+    "BF16"
+   ],
+   "shape": [
+    8192
+   ]
+  }
+ }
+}

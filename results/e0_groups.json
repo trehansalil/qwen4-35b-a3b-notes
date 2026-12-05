@@ -1,0 +1,27 @@
+{
+ "groups": {
+  "lm_head": 508559360,
+  "token_embedding": 508559360,
+  "gated_residual": 343023616,
+  "gated_delta_net": 1011553920,
+  "routed_experts": 32212254720,
+  "router": 20971520,
+  "shared_expert": 125911040,
+  "ple_dense": 21028899,
+  "ngram_table": 20480458752,
+  "sparse_attention": 285744640,
+  "vision": 446571248,
+  "mtp": 858624768
+ },
+ "total": 56823261843,
+ "main_model": 35037607075,
+ "active_with_embedding_and_head": 3831985315,
+ "active_without_embedding_and_head": 2814866595,
+ "repo": "Qwen/Qwen4-35B-A3B",
+ "revision": "849378c8db0d4537b7c6731738147378729d8920",
+ "env": {
+  "python": "3.12.3",
+  "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.39",
+  "utc": "2026-12-05T04:52:52Z"
+ }
+}
