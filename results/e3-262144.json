@@ -1,0 +1,149 @@
+{
+ "experiment": "e3-262144",
+ "seed": 42,
+ "temperature": 0,
+ "env": {
+  "python": "3.9.6",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "utc": "2026-12-06T04:51:45Z"
+ },
+ "llama_cpp": "version: 1.1.1-dev (build 1, commit 1579b02)\nbuilt with AppleClang 21.0.0.21000401 for Darwin arm64",
+ "chip": "Apple M4 Pro",
+ "ram_bytes": 68719476736,
+ "model": "Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf",
+ "configs": [
+  {
+   "name": "ctx-262144",
+   "args": [
+    "-m",
+    "/Users/USER/qwen4-bench/models/Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf",
+    "-c",
+    "262144",
+    "--parallel",
+    "1",
+    "--reasoning",
+    "off",
+    "--port",
+    "8099",
+    "--cache-ram",
+    "0",
+    "-lv",
+    "4",
+    "--lazy-mode",
+    "on",
+    "--load-mode",
+    "mmap",
+    "-ot",
+    "per_layer_token_embd=CPU"
+   ],
+   "ctx": 262144,
+   "after_load": {
+    "load_s": 2.0,
+    "footprint_gb": 6.555,
+    "rss_gb": 26.431,
+    "swap_delta_mb": 0.0,
+    "lms_loaded": [],
+    "lms_new_requests": 0,
+    "lazy_read_lines": 1
+   },
+   "after_prompts": {
+    "load_s": 2.0,
+    "footprint_gb": 6.929,
+    "rss_gb": 33.476,
+    "swap_delta_mb": 0.0,
+    "lms_loaded": [],
+    "lms_new_requests": 0,
+    "lazy_read_lines": 1
+   },
+   "summary": {
+    "code": {
+     "n": 3,
+     "decode_tps_median": 47.37,
+     "prefill_tps_median": 189.14
+    },
+    "long": {
+     "n": 1,
+     "decode_tps_median": 35.29,
+     "prefill_tps_median": 516.3
+    },
+    "prose": {
+     "n": 3,
+     "decode_tps_median": 47.34,
+     "prefill_tps_median": 179.84
+    }
+   },
+   "rows": [
+    {
+     "kind": "code",
+     "prompt_id": 0,
+     "rep": 0,
+     "prompt_n": 45,
+     "prompt_per_second": 197.23347183506021,
+     "predicted_n": 256,
+     "predicted_per_second": 47.455615972034316,
+     "cache_n": 0
+    },
+    {
+     "kind": "code",
+     "prompt_id": 1,
+     "rep": 0,
+     "prompt_n": 38,
+     "prompt_per_second": 182.2515743178755,
+     "predicted_n": 256,
+     "predicted_per_second": 47.36698097909221,
+     "cache_n": 0
+    },
+    {
+     "kind": "code",
+     "prompt_id": 2,
+     "rep": 0,
+     "prompt_n": 41,
+     "prompt_per_second": 189.13881866661745,
+     "predicted_n": 256,
+     "predicted_per_second": 47.36319790368629,
+     "cache_n": 0
+    },
+    {
+     "kind": "prose",
+     "prompt_id": 0,
+     "rep": 0,
+     "prompt_n": 41,
+     "prompt_per_second": 189.00977318827216,
+     "predicted_n": 256,
+     "predicted_per_second": 47.32194884775694,
+     "cache_n": 0
+    },
+    {
+     "kind": "prose",
+     "prompt_id": 1,
+     "rep": 0,
+     "prompt_n": 36,
+     "prompt_per_second": 178.03449912960912,
+     "predicted_n": 256,
+     "predicted_per_second": 47.343852085181055,
+     "cache_n": 0
+    },
+    {
+     "kind": "prose",
+     "prompt_id": 2,
+     "rep": 0,
+     "prompt_n": 37,
+     "prompt_per_second": 179.84300191994555,
+     "predicted_n": 256,
+     "predicted_per_second": 47.33787566549164,
+     "cache_n": 0
+    },
+    {
+     "kind": "long",
+     "prompt_id": 0,
+     "rep": 0,
+     "prompt_n": 200960,
+     "prompt_per_second": 516.2956999250547,
+     "predicted_n": 64,
+     "predicted_per_second": 35.28765318622303,
+     "cache_n": 0
+    }
+   ]
+  }
+ ]
+}
